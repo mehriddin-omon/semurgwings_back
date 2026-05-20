@@ -1,0 +1,44 @@
+{
+  "name": "semurg-backend",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "typecheck": "tsc --noEmit",
+    "db:generate": "drizzle-kit generate",
+    "db:migrate": "drizzle-kit migrate",
+    "db:push": "drizzle-kit push",
+    "db:seed": "npx tsx src/server/db/seeds/initial.ts",
+    "db:seed:achievements": "npx tsx src/server/db/seeds/achievements.ts",
+    "db:seed:admin": "npx tsx src/server/db/seeds/admin-user.ts",
+    "db:studio": "drizzle-kit studio",
+    "import:tale": "npx tsx packages/import-tool/src/cli.ts import"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.0.0",
+    "@tanstack/react-query": "^5.9.0",
+    "@trpc/next": "^11.0.0",
+    "@trpc/react-query": "^11.0.0",
+    "@trpc/server": "^11.0.0",
+    "drizzle-orm": "^0.45.2",
+    "next": "15.5.0",
+    "pg": "^8.11.0",
+    "react": "19.0.0",
+    "react-dom": "19.0.0",
+    "zod": "^3.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/pg": "^8.20.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "drizzle-kit": "^0.31.10",
+    "eslint": "^8.0.0",
+    "eslint-config-next": "^15.0.0",
+    "tsx": "^4.22.3",
+    "typescript": "^5.5.0"
+  }
+}
